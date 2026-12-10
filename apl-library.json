@@ -3,7 +3,7 @@
  "package": "numpydoc",
  "version": "1.0.0",
  "title": "مكتبة numpydoc للغة APL",
- "description": "مكتبة numpydoc للغة APL. كلمات عربية للغة APL تلف حزمة numpydoc.",
+ "description": "توثيق docstrings بنمط NumPy داخل Sphinx بأسماء عربية: الاستخراج والتحقق.",
  "entry": "numpydoc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
